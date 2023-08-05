@@ -1,3 +1,4 @@
+## Utilities and Web Apps
 
 -   [Mediation Power Analysis Web App](https://davidakenny.shinyapps.io/MedPower/)
 -   [Power Analysis for General ANOVA](https://jakewestfall.shinyapps.io/pangea/)
@@ -6,3 +7,10 @@
 -   [interActive - Visualizing Interactions](https://connorjmccabe.shinyapps.io/interactive/)
 -   [zoteroBib - Bibliography Generator](https://zbib.org/)
 -   [Interaction Power Analysis Shiny App](https://david-baranger.shinyapps.io/InteractionPoweR_analytic/)
+
+## R And Statistics
+
+-   [Fundamentals of Data Visualization](https://clauswilke.com/dataviz/)
+-   [Data Visualization - A practical introduction](https://socviz.co/index.html#preface)
+-   [Personality Project for R](http://personality-project.org/r/)
+-   [R for Data Science](https://r4ds.had.co.nz/index.html)
