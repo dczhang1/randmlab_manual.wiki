@@ -10,3 +10,5 @@ This page contains various procedures, tools, and resources to successfully cond
 |Risk Style Scale|NSF|Data Collection|Don
 |Talent Beliefs|None|Writing|Don|
 |Risk Happiness|NSF|In Progress|Gabrielle, Colette, Don|
+|Risk Propensity and Salary|None|Data Analysis|John-Luke, Don|
+
