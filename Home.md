@@ -14,5 +14,5 @@ This page contains various procedures, tools, and resources to successfully cond
 |Experiment Review|None|In Progress|Don, Hannah, Tyler|
 |Risk Perceptions at Work|NSF|In Progress|Don, Katelyn|
 |Thesis: Chronotype and Deviance|Gurman|In Progress|Katelyn
-|Single Item Measure|NSF|R&R|Don, Gino, Tyler|
+|Single Item Risk Measure|NSF|R&R|Don, Gino, Tyler|
 
