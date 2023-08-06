@@ -2,8 +2,8 @@ This page contains various procedures, tools, and resources to successfully cond
 
 # Summary of On-Going Projects
 
-| Conference          | Date     | Submission Deadline |
-|---------------------|----------|---------------------|
+| Conference          | Date     | Status |
+|-|-|-|
 | SIOP Conference     | April    | October             |
 | SJDM Annual Meeting | November | June                |
 | IPAC Conference     | July     | Janurary            |
