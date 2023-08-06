@@ -11,4 +11,7 @@ This page contains various procedures, tools, and resources to successfully cond
 |Talent Beliefs|None|Writing|Don|
 |Risk Happiness|NSF|In Progress|Gabrielle, Colette, Don|
 |Risk Propensity and Salary|None|Data Analysis|John-Luke, Don|
+|Narcissism and Risk Taking|Gurman|Writing|Tyler, Don
+|Experiment Review|None|In Progress|Don, Hannah, Tyler|
+|Risk Perceptions at Work|NSF|In Progress|Don, Katelyn|
 
