@@ -2,8 +2,11 @@ This page contains various procedures, tools, and resources to successfully cond
 
 # Summary of On-Going Projects
 
-|Project |Funding Source|Investigator|Status
-|-|-|-|-|
-|Risk Takers at Work Meta| NSF | DCZ, KR, TC, HP | Writing
-|Risk Taking Review | NSF | DCZ, KR | Writing
-|Single Item Risk Measure |NSF | DCZ, GH, TC | R&R at Journal of Risk Research
+|Project|Funding|Status|Investigators|
+|---|---|---|---|
+|Risk Meta|NSF|Writing|Don, Katelyn, Hannah, Tyler|
+|Risk Review|NSF|Writing|Don, Katelyn|
+|Single Item Measure|NSF|R&R|Don, Gino, Tyler|
+|Risk Style Scale|NSF|Data Collection|Don
+|Talent Beliefs|None|Writing|Don|
+|Risk Happiness|NSF|In Progress|Gabrielle, Colette, Don|
