@@ -14,4 +14,5 @@ This page contains various procedures, tools, and resources to successfully cond
 |Narcissism and Risk Taking|Gurman|Writing|Tyler, Don
 |Experiment Review|None|In Progress|Don, Hannah, Tyler|
 |Risk Perceptions at Work|NSF|In Progress|Don, Katelyn|
+|Thesis: Chronotype and Deviance|Gurman|In Progress|Katelyn
 
