@@ -1,6 +1,6 @@
 This page contains various procedures, tools, and resources to successfully conduct research in the RANDM Lab. 
 
-# Current Projects (2023-2024)
+# Projects (2023-2024)
 
 |Project|Status|Investigators|
 |---|---|---|
