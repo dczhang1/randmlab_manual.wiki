@@ -14,7 +14,7 @@
 
 # Add Course
 
-**Step 1**. Scroll down and click "ADD COURSE" 
+**Step 1**. Scroll down and click "ADD COURSE". Here you can also review completed courses or retrieve your certificate. 
 
 ![image](https://github.com/dczhang1/randmlab_manual/assets/33037949/7699e070-19e4-4dc6-b542-001bc969e86b)
 
