@@ -13,6 +13,6 @@ This page contains various procedures, tools, and resources to successfully cond
 |Narcissism and Risk Taking|Writing|Tyler, Don
 |Experiment Review|In Progress|Don, Hannah, Tyler|
 |Risk Perceptions at Work|In Progress|Don, Katelyn|
-|Thesis: Chronotype and Deviance||In Progress|Katelyn|
+|Thesis: Chronotype and Deviance|In Progress|Katelyn|
 |Single Item Risk Measure|R&R|Don, Gino, Tyler|
 
