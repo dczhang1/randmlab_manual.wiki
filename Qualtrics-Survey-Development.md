@@ -43,6 +43,12 @@ Multiple choice questions can also be formatted as "Drop-down" (see "Format" opt
 
 When using multiple choice questions, it is best to have one on each new page, to improve readability. 
 
+# Coding and Labels
+
+I recommend manually checking the value coding and question export tags for all your survey items. Sometimes, the process of adding/removing items may shuffle the labels. This option is also useful when there is an attention check question embedded in a questionnaire. I advise labeling attention check question separately while keeping other questions in original item order. The Recode Values menu can be found by expanding the "Question Behavior" tab after selection the question. 
+
+![image](https://github.com/dczhang1/randmlab_manual/assets/33037949/28913852-e858-48d9-90dc-350153e57260)
+
 # Naming Conventions
 
 Using consistent naming conventions makes your survey more reusable and readable. Below are some general naming conventions for surveys in this study. 
@@ -55,11 +61,21 @@ Using consistent naming conventions makes your survey more reusable and readable
 
 Use attention check questions throughout a survey. Generally, use one attention check question if the survey is less than 5 minutes and two attention check questions for surveys between five and ten minutes. If the survey is administered on Prolific, you must follow their [policies](https://researcher-help.prolific.co/hc/en-gb/articles/360009223553-Prolific-s-Attention-and-Comprehension-Check-Policy). 
 
-I also recommend using Qualtrics' internal scoring option to "score" your attention check questions. This process is easier manually scoring. 
+I also recommend using Qualtrics' internal [scoring](https://www.qualtrics.com/support/survey-platform/survey-module/survey-tools/scoring/) option to "score" your attention check questions. This process is easier manually scoring. 
+
+# Other Options
+
+**Response Requirements**: I suggest using "Request Response" for all survey items. "Force Response" should only be used under special circumstances. Generally, participants have the right to skip any questions so Force Response is rarely an appropriate option unless in experimental designs where a response is required. 
+
+**Prolific Integration**: If the survey is administered on Prolific, make sure to follow the [integration guide](https://researcher-help.prolific.co/hc/en-gb/articles/360009224113-Qualtrics-integration-guide) which include how to use custom survey links, automatically linked Prolific IDs, and custom completion codes. 
 
 # Codebook
 
 Please use this template to create a [codebook](https://lsumail2.sharepoint.com/:x:/r/sites/Team-HSS-PsychologyIOPsychologyArea-RANDMLab/Shared%20Documents/RANDM-Lab%20%F0%9F%A4%96/Resources/CodebookTemplate.xlsx?d=w085a5b9bb56d4c3884b41c3b1fe84c1d&csf=1&web=1&e=KNVQek) for your survey. I generally advise creating the codebook after the data is collected because there are often last minute changes to the survey that may not be captured in the codebook if it is created too early in the process. 
+
+# Advanced Experimental Design
+
+
 
 # Checklist
 
