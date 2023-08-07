@@ -21,6 +21,10 @@ For survey research, I advise using a new block for every single psychological m
 **For example**
 ![image](https://github.com/dczhang1/randmlab_manual/assets/33037949/400b4acc-3554-4488-8843-4e13ac2b2dff)
 
+# Question Types
+
+Please use the appropriate question type based on the needs of the item/question. 
+
 # Naming Conventions
 
 Using consistent naming conventions makes your survey more reusable and readable. Below are some general naming conventions for surveys in this study. 
@@ -29,3 +33,10 @@ Using consistent naming conventions makes your survey more reusable and readable
 - Never use spaces in labeling. Underscore is preferred (e.g., RISK_STYLE)
 - Keep variable labels at a reasonable length (8 to 10 characters max). 
 
+# Attention Check
+
+Use attention check questions throughout a survey. Generally, use one attention check question if the survey is less than 5 minutes and two attention check questions for surveys between five and ten minutes. If the survey is administered on Prolific, you must follow their [policies](https://researcher-help.prolific.co/hc/en-gb/articles/360009223553-Prolific-s-Attention-and-Comprehension-Check-Policy).
+
+# Codebook
+
+Please use this template to create a [codebook](https://lsumail2.sharepoint.com/:x:/r/sites/Team-HSS-PsychologyIOPsychologyArea-RANDMLab/Shared%20Documents/RANDM-Lab%20%F0%9F%A4%96/Resources/CodebookTemplate.xlsx?d=w085a5b9bb56d4c3884b41c3b1fe84c1d&csf=1&web=1&e=KNVQek) for your survey. I generally advise creating the codebook after the data is collected because there are often last minute changes to the survey that may not be captured in the codebook if it is created too early in the process. 
