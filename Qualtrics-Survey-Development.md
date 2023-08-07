@@ -69,6 +69,11 @@ I also recommend using Qualtrics' internal [scoring](https://www.qualtrics.com/s
 
 **Prolific Integration**: If the survey is administered on Prolific, make sure to follow the [integration guide](https://researcher-help.prolific.co/hc/en-gb/articles/360009224113-Qualtrics-integration-guide) which include how to use custom survey links, automatically linked Prolific IDs, and custom completion codes. 
 
+**Validation**: Add validation is an option to ensure that open-ended responses adhere to certain formats (e.g., number only). The following might be used as an example to ensure open-ended entries of Age follow specific formats. 
+
+![image](https://github.com/dczhang1/randmlab_manual/assets/33037949/0925d8b7-44e7-40b0-b1dc-f5d3949c38d5)
+
+
 # Codebook
 
 Please use this template to create a [codebook](https://lsumail2.sharepoint.com/:x:/r/sites/Team-HSS-PsychologyIOPsychologyArea-RANDMLab/Shared%20Documents/RANDM-Lab%20%F0%9F%A4%96/Resources/CodebookTemplate.xlsx?d=w085a5b9bb56d4c3884b41c3b1fe84c1d&csf=1&web=1&e=KNVQek) for your survey. I generally advise creating the codebook after the data is collected because there are often last minute changes to the survey that may not be captured in the codebook if it is created too early in the process. 
