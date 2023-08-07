@@ -9,8 +9,8 @@ This page contains various procedures, tools, and resources to successfully cond
 |Risk Happiness|In Progress|Gabrielle, Colette, Don|
 |Risk Propensity and Salary|Data Analysis|John-Luke, Don|
 |Narcissism and Risk Taking|Writing|Tyler, Don
-|Experiment Review|In Progress|Don, Hannah, Tyler|
-|Risk Perceptions at Work|In Progress|Don, Katelyn|
+|Experiment Review|In Progress|Hannah, Tyler, Don|
+|Risk Perceptions at Work|In Progress|Katelyn, Don|
 |Thesis: Chronotype and Deviance|In Progress|Katelyn|
 |Single Item Risk Measure|R&R|Don, Gino, Tyler|
 |Risk Style Scale|Data Collection|Don
