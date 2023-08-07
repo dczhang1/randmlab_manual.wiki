@@ -23,7 +23,25 @@ For survey research, I advise using a new block for every single psychological m
 
 # Question Types
 
-Please use the appropriate question type based on the needs of the item/question. 
+Please use the appropriate question type based on the needs of the item/question. With that said, the following question types will be commonly used. 
+
+**Matrix table** is most frequently used for multi-item psychometric measures using Likert scales:
+
+![image](https://github.com/dczhang1/randmlab_manual/assets/33037949/fece771c-3602-4a65-b474-805b4ef15364)
+
+**Text entry** can be used for open-ended text responses. Some variables suitable for text entry include age, occupation, job title, etc. 
+
+![image](https://github.com/dczhang1/randmlab_manual/assets/33037949/a07621de-d14c-4bce-a76c-f5d571ea859f)
+
+**Multiple choice** is the most flexible and is used for single Likert-style items with discrete choices. 
+
+![image](https://github.com/dczhang1/randmlab_manual/assets/33037949/c8a57fd0-6577-4035-b0bd-69307a6ca02c)
+
+Multiple choice questions can also be formatted as "Drop-down" (see "Format" option under "Edit Question"). This is useful when there are many (e.g., 7 or more) discrete choices. 
+
+![image](https://github.com/dczhang1/randmlab_manual/assets/33037949/5bd6c30c-5519-4800-acc0-5d12e1289fd6)
+
+When using multiple choice questions, it is best to have one on each new page, to improve readability. 
 
 # Naming Conventions
 
