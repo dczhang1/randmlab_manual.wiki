@@ -6,6 +6,9 @@ All lab members involved in data analysis should have a GitHub.com account and d
 
 New projects should be initiated using GitHub and Don's project template. Make habit of pulling from the master branch every time you start working on the project. Commit/push frequently as you make progress. Include notes on commit messages to denote changes and progress made.
 
+## Github and RStudio
+
+
 ## Workflow
 
 Everyone may have personal preferences on how to manage their digital lives and files. Although I believe that is critical for every lab members to maintain a tidy and organized digital working space, I will not supervise or micro-manage how you organize your files on your personal computers. However, I do expect the following when it comes to work related to the lab, including your theses/dissertations.
