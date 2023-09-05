@@ -78,7 +78,9 @@ I also recommend using Qualtrics' internal [scoring](https://www.qualtrics.com/s
 
 Please use this template to create a [codebook](https://lsumail2.sharepoint.com/:x:/r/sites/Team-HSS-PsychologyIOPsychologyArea-RANDMLab/Shared%20Documents/RANDM-Lab%20%F0%9F%A4%96/Resources/CodebookTemplate.xlsx?d=w085a5b9bb56d4c3884b41c3b1fe84c1d&csf=1&web=1&e=KNVQek) for your survey. I generally advise creating the codebook after the data is collected because there are often last minute changes to the survey that may not be captured in the codebook if it is created too early in the process. 
 
-# Advanced Experimental Design
+# Advanced Design and Features
+
+[Qualtrics and SONA Integration](https://www.sona-systems.com/help/qualtrics/)
 
 
 
