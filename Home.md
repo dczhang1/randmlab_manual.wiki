@@ -12,6 +12,6 @@ This page contains various procedures, tools, and resources to successfully cond
 |Experiment Review|In Progress|Hannah, Tyler, Don|
 |Risk Perceptions at Work|In Progress|Katelyn, Don|
 |Thesis: Chronotype and Deviance|In Progress|Katelyn|
-|Single Item Risk Measure|R&R|Don, Gino, Tyler|
+|Single Item Risk Measure|Accepted|Don, Gino, Tyler|
 
 
