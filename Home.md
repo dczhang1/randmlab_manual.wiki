@@ -6,7 +6,8 @@ This page contains various procedures, tools, and resources to successfully cond
 |---|---|---|
 |Risk Meta|Writing|Don, Katelyn, Hannah, Tyler|
 |Risk Review|Writing|Katelyn, Don|
-|Risk Happiness|In Progress|Gabrielle, Colette, Don|
+|Risk Happiness|In Progress|Gabrielle, Colette, Don, Katelyn|
+|Risk Styles|In Progress|Don, Rachel|
 |Risk Propensity and Salary|Data Analysis|John-Luke, Don|
 |Narcissism and Risk Taking|Writing|Tyler, Don
 |Experiment Review|In Progress|Hannah, Tyler, Don|
