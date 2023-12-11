@@ -5,7 +5,7 @@ This page contains various procedures, tools, and resources to successfully cond
 |Project|Status|Investigators|
 |---|---|---|
 |Risk Meta|Writing|Don, Katelyn, Hannah, Tyler|
-|Risk Review|Writing|Katelyn, Don|
+|Risk Review|Writing|Don, Katelyn|
 |Risk Styles|Writing|Don, Rachel|
 |Risk Propensity and Salary|Writing|John-Luke, Don|
 |Narcissism and Risk Taking|Writing|Tyler, Don
