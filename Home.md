@@ -7,10 +7,10 @@ This page contains various procedures, tools, and resources to successfully cond
 |Risk Meta|Writing|Don, Katelyn, Hannah, Tyler|
 |Risk Review|Writing|Katelyn, Don|
 |Risk Styles|Writing|Don, Rachel|
+|Risk Propensity and Salary|Writing|John-Luke, Don|
+|Narcissism and Risk Taking|Writing|Tyler, Don
 |Risk Happiness|In Progress|Gabrielle, Colette, Katelyn, Don|
 |Risk Taking at Work|In Progress|Katelyn, Don|
 |Experiment Review|In Progress|Hannah, Tyler, Don|
 |Thesis: Chronotype and Deviance|In Progress|Katelyn|
-|Risk Propensity and Salary|Writing|John-Luke, Don|
-|Narcissism and Risk Taking|Writing|Tyler, Don
 
