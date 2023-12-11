@@ -11,7 +11,6 @@ This page contains various procedures, tools, and resources to successfully cond
 |Risk Taking at Work|In Progress|Katelyn, Don|
 |Experiment Review|In Progress|Hannah, Tyler, Don|
 |Thesis: Chronotype and Deviance|In Progress|Katelyn|
-|Single Item Risk Measure|Accepted|Don, Gino, Tyler|
 |Risk Propensity and Salary|Data Analysis|John-Luke, Don|
 |Narcissism and Risk Taking|Writing|Tyler, Don
 
