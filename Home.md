@@ -9,7 +9,7 @@ This page contains various procedures, tools, and resources to successfully cond
 |Risk Styles|Writing|Don, Rachel|
 |Risk Propensity and Salary|Writing|John-Luke, Don|
 |Narcissism and Risk Taking|Writing|Tyler, Don
-|Risk Happiness|In Progress|Gabrielle, Colette, Katelyn, Don|
+|Risk and Happiness|In Progress|Gabrielle, Colette, Katelyn, Don|
 |Ecology of Risk Taking at Work|In Progress|Don, Katelyn|
 |Experiment Review|In Progress|Vanessa, Don, Hannah|
 |Gender and Risk Judgments|In Progress|Vanessa & Don|
