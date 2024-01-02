@@ -11,6 +11,7 @@ This page contains various procedures, tools, and resources to successfully cond
 |Narcissism and Risk Taking|Writing|Tyler, Don
 |Risk Happiness|In Progress|Gabrielle, Colette, Katelyn, Don|
 |Risk Taking at Work|In Progress|Don, Katelyn|
-|Experiment Review|In Progress|Don, Hannah, Tyler|
-|Thesis: Chronotype and Deviance|In Progress|Katelyn|
+|Experiment Review|In Progress|Vanessa, Don, Hannah, Tyler|
+|Gender and Risk Judgments|In Progress|Vanessa & Don|
+|Thesis: Chronotype and Deviance|In Progress|Katelyn & Don|
 
