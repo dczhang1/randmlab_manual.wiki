@@ -8,7 +8,8 @@ This page contains various procedures, tools, and resources to successfully cond
 |Risk Review|Writing|Don, Katelyn|
 |Risk Styles|Writing|Don, Rachel|
 |Risk Propensity and Salary|Writing|John-Luke, Don|
-|Narcissism and Risk Taking|Writing|Tyler, Don
+|Narcissism and Risk Taking|Writing|Tyler, Don|
+|Talent Beliefs|Writing|Don|
 |Risk and Happiness|In Progress|Gabrielle, Colette, Katelyn, Don|
 |Ecology of Risk Taking at Work|In Progress|Don, Katelyn|
 |Experiment Review|In Progress|Vanessa, Don, Hannah|
