@@ -14,4 +14,4 @@
 -   [Data Visualization - A practical introduction](https://socviz.co/index.html#preface)
 -   [Personality Project for R](http://personality-project.org/r/)
 -   [R for Data Science](https://r4ds.had.co.nz/index.html)
--   [Psychometrics in R]https://bookdown.org/annabrown/psychometricsR/
+-   [Psychometrics in R](https://bookdown.org/annabrown/psychometricsR/)
