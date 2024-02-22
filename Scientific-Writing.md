@@ -24,10 +24,10 @@ This book present an overview on scientific writing for publication and grants. 
 
 There are many great articles on writing and theorizing in organizational and management sciences. Below are just a few that were particularly influential for me. 
 
-Locke, K., & Golden-Biddle, K. (1997). Constructing Opportunities for Contribution: Structuring Intertextual Coherence and “Problematizing” in Organizational Studies. Academy of Management Journal, 41.
+* Locke, K., & Golden-Biddle, K. (1997). Constructing Opportunities for Contribution: Structuring Intertextual Coherence and “Problematizing” in Organizational Studies. Academy of Management Journal, 41.
 
-Patriotta, G. (2017). Crafting papers for publication: Novelty and convention in academic writing. Journal of Management Studies
+* Patriotta, G. (2017). Crafting papers for publication: Novelty and convention in academic writing. Journal of Management Studies
 
-Grant, A. M., & Pollock, T. G. (2011). Publishing in AMJ—Part 3: Setting the Hook. Academy of Management Journal, 54(5), 873–879. https://doi.org/10.5465/amj.2011.4000
+* Grant, A. M., & Pollock, T. G. (2011). Publishing in AMJ—Part 3: Setting the Hook. Academy of Management Journal, 54(5), 873–879. https://doi.org/10.5465/amj.2011.4000
 
-Hollenbeck, J. R. (2008). The role of editing in knowledge development: Consensus shifting and consensus creation. In Opening the black box of editorship (pp. 16-26). London: Palgrave Macmillan UK.
+* Hollenbeck, J. R. (2008). The role of editing in knowledge development: Consensus shifting and consensus creation. In Opening the black box of editorship (pp. 16-26). London: Palgrave Macmillan UK.
