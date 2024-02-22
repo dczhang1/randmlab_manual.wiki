@@ -1,11 +1,6 @@
 
 # Reading List
 
-## Blogs
-- [Abstract decomposition matrix](http://www.raulpacheco.org/2023/03/the-abstract-decomposition-matrix-technique-to-find-a-gap-in-the-literature/)
-- [Asking good research questions](http://www.raulpacheco.org/2020/03/a-sequential-framework-for-teaching-how-to-write-good-research-questions/)
-- [Writing briefly](https://www.paulgraham.com/writing44.html)
-
 ## Books
 [Writing Science - by Joshua Schimel](https://www.amazon.com/Writing-Science-Papers-Proposals-Funded/dp/0199760241)
 This book present an overview on scientific writing for publication and grants. What I appreciate is the focus on higher-level organizational themes of scientific writing, and different rules for pacing. It discusses how different structures can be used for different outlets (e.g., grants, long articles, short articles) while showing similarities in the underlying structures. It changed the way I think about how to organize articles to maximize impact. 
@@ -31,3 +26,10 @@ There are many great articles on writing and theorizing in organizational and ma
 * Grant, A. M., & Pollock, T. G. (2011). Publishing in AMJ—Part 3: Setting the Hook. Academy of Management Journal, 54(5), 873–879. https://doi.org/10.5465/amj.2011.4000
 
 * Hollenbeck, J. R. (2008). The role of editing in knowledge development: Consensus shifting and consensus creation. In Opening the black box of editorship (pp. 16-26). London: Palgrave Macmillan UK.
+
+## Blogs
+
+- [Abstract decomposition matrix](http://www.raulpacheco.org/2023/03/the-abstract-decomposition-matrix-technique-to-find-a-gap-in-the-literature/)
+- [Asking good research questions](http://www.raulpacheco.org/2020/03/a-sequential-framework-for-teaching-how-to-write-good-research-questions/)
+- [Writing briefly](https://www.paulgraham.com/writing44.html)
+
