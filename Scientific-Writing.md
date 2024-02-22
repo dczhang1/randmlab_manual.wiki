@@ -23,7 +23,7 @@ There are many great articles on writing and theorizing in organizational and ma
 
 * Patriotta, G. (2017). Crafting papers for publication: Novelty and convention in academic writing. Journal of Management Studies
 
-* Grant, A. M., & Pollock, T. G. (2011). Publishing in AMJ—Part 3: Setting the Hook. Academy of Management Journal, 54(5), 873–879. https://doi.org/10.5465/amj.2011.4000
+* Grant, A. M., & Pollock, T. G. (2011). Publishing in AMJ—Part 3: Setting the Hook. Academy of Management Journal, 54(5), 873–879. https://doi.org/10.5465/amj.2011.4000 (Every article in this editorial are high-quality)
 
 * Hollenbeck, J. R. (2008). The role of editing in knowledge development: Consensus shifting and consensus creation. In Opening the black box of editorship (pp. 16-26). London: Palgrave Macmillan UK.
 
