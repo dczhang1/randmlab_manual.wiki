@@ -11,4 +11,4 @@
 
 
 ## Books
-
+[Writing Science - by Joshua Schimel](https://www.amazon.com/Writing-Science-Papers-Proposals-Funded/dp/0199760241)
