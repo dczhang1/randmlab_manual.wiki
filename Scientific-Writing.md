@@ -22,7 +22,7 @@ This book present an overview on scientific writing for publication and grants. 
 
 ## Articles
 
-There are many great articles on writing and theorizing in organizational and management sciences. Below are just a few that were particularly influential for me. 
+There are many great articles on writing and theorizing in organizational and management sciences. Below are just a few that were particularly influential for me and ones that I revisit from time to time. 
 
 * Locke, K., & Golden-Biddle, K. (1997). Constructing Opportunities for Contribution: Structuring Intertextual Coherence and “Problematizing” in Organizational Studies. Academy of Management Journal, 41.
 
