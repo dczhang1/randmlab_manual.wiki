@@ -6,10 +6,6 @@
 - [Asking good research questions](http://www.raulpacheco.org/2020/03/a-sequential-framework-for-teaching-how-to-write-good-research-questions/)
 - [Writing briefly](https://www.paulgraham.com/writing44.html)
 
-## Articles
-
-
-
 ## Books
 [Writing Science - by Joshua Schimel](https://www.amazon.com/Writing-Science-Papers-Proposals-Funded/dp/0199760241)
 This book present an overview on scientific writing for publication and grants. What I appreciate is the focus on higher-level organizational themes of scientific writing, and different rules for pacing. It discusses how different structures can be used for different outlets (e.g., grants, long articles, short articles) while showing similarities in the underlying structures. It changed the way I think about how to organize articles to maximize impact. 
@@ -24,3 +20,14 @@ This book present an overview on scientific writing for publication and grants. 
 
 [Writing for busy readers - by Todd Rogers](https://www.amazon.com/Writing-Busy-Readers-Communicate-Effectively/dp/B0BR8J9XR7/ref=sr_1_1?dib=eyJ2IjoiMSJ9.S468i2-s74-iYv2nSVAwh-WmcXvTIlalWCLtYxHOjEtbvKFYMz2rHSVF61I6DBuP0VWmMcumsJIIzoX9qBpq3IGD55NKLtqCebDMrFb7x4OQJye-NJktoFKp-G7nNJqAc_8U1kOurQAE0enCWkK3UEP_McR5obRcHb6ue-Cw4bOctlq-ba_L_bIlz1z19UfLbvNc9gGkIlrFxPqDR5AgVt-De8VKa096z8cpigpW-RM.f_HubrYgYZgqEV0KcXosGW8NzeiUu-GfnPQ6mhnVH3I&dib_tag=se&keywords=writing+for+busy+readers&qid=1708637521&sr=8-1). This books combines psychological research from social and media psychology with non-fiction writing. It provides research evidence on how people process written information to support their central thesis, which that writing should be simple and concise. It hits home the key point that all non-fiction writing should be seen as a service to the reader. As writers, our job is to convey the most useful information while minimizing effort for the reader. 
 
+## Articles
+
+There are many great articles on writing and theorizing in organizational and management sciences. Below are just a few that were particularly influential for me. 
+
+Locke, K., & Golden-Biddle, K. (1997). Constructing Opportunities for Contribution: Structuring Intertextual Coherence and “Problematizing” in Organizational Studies. Academy of Management Journal, 41.
+
+Patriotta, G. (2017). Crafting papers for publication: Novelty and convention in academic writing. Journal of Management Studies
+
+Grant, A. M., & Pollock, T. G. (2011). Publishing in AMJ—Part 3: Setting the Hook. Academy of Management Journal, 54(5), 873–879. https://doi.org/10.5465/amj.2011.4000
+
+Hollenbeck, J. R. (2008). The role of editing in knowledge development: Consensus shifting and consensus creation. In Opening the black box of editorship (pp. 16-26). London: Palgrave Macmillan UK.
