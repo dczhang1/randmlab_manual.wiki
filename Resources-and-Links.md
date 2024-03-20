@@ -15,3 +15,4 @@
 -   [Personality Project for R](http://personality-project.org/r/)
 -   [R for Data Science](https://r4ds.had.co.nz/index.html)
 -   [Psychometrics in R](https://bookdown.org/annabrown/psychometricsR/)
+-   [People Analytics in R](https://peopleanalytics-regression-book.org/)
