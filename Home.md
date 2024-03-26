@@ -7,7 +7,7 @@ This page contains various procedures, tools, and resources to successfully cond
 |Risk Meta|Under Review|Don, Katelyn, Hannah, Tyler|
 |Risk Review|Under Review|Don, Katelyn|
 |Risk Styles|Writing|Don, Rachel|
-|Risk Propensity and Salary|Writing|John-Luke, Vanessa, Don|
+|Risk Propensity and Salary|Writing|Vanessa, Don, John-Luke|
 |Narcissism and Risk Taking|Writing|Tyler, Don|
 |Talent Beliefs|Writing|Don|
 |Risk and Happiness|In Progress|Gabrielle, Colette, Katelyn, Don|
