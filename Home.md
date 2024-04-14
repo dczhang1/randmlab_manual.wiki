@@ -4,10 +4,10 @@ This page contains various procedures, tools, and resources to successfully cond
 
 |Project|Status|Investigators|
 |---|---|---|
-|Risk Meta|Under Review|Don, Katelyn, Hannah, Tyler|
-|Risk Review|Under Review|Don, Katelyn|
+|Risk Meta|Under Review @ JAP|Don, Katelyn, Hannah, Tyler|
+|Risk Propensity and Salary|Under Review @ PWQ|Vanessa, Don, John-Luke|
+|Risk Review|Writing|Don, Katelyn|
 |Risk Styles|Writing|Don, Rachel|
-|Risk Propensity and Salary|Writing|Vanessa, Don, John-Luke|
 |Narcissism and Risk Taking|Writing|Tyler, Don|
 |Talent Beliefs|Writing|Don|
 |Risk and Happiness|In Progress|Gabrielle, Colette, Katelyn, Don|
