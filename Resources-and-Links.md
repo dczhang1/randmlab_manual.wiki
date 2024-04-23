@@ -8,7 +8,7 @@
 -   [zoteroBib - Bibliography Generator](https://zbib.org/)
 -   [Interaction Power Analysis Shiny App](https://david-baranger.shinyapps.io/InteractionPoweR_analytic/)
 
-## R And Statistics
+## R and Statistics
 
 -   [Fundamentals of Data Visualization](https://clauswilke.com/dataviz/)
 -   [Data Visualization - A practical introduction](https://socviz.co/index.html#preface)
@@ -20,3 +20,4 @@
 -   [Meta-analysis for R](https://bookdown.org/MathiasHarrer/Doing_Meta_Analysis_in_R/)
 -   [R for the Rest of Us](https://book.rfortherestofus.com/)
 -   [Mixed Models in R](https://m-clark.github.io/mixed-models-with-R/)
+-   [Structural Equation Modeling Course - Sacha Epskamp(http://sachaepskamp.com/SEM2020)
