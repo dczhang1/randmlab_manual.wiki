@@ -19,3 +19,4 @@
 -   [People Analytics in R](https://peopleanalytics-regression-book.org/)
 -   [Meta-analysis for R](https://bookdown.org/MathiasHarrer/Doing_Meta_Analysis_in_R/)
 -   [R for the Rest of Us](https://book.rfortherestofus.com/)
+-   [Mixed Models in R](https://m-clark.github.io/mixed-models-with-R/)
