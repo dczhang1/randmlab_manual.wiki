@@ -12,6 +12,7 @@
 
 -   [Fundamentals of Data Visualization](https://clauswilke.com/dataviz/)
 -   [Data Visualization - A practical introduction](https://socviz.co/index.html#preface)
+-   [Guide to Plotting in R](https://www.cedricscherer.com/2019/08/05/a-ggplot2-tutorial-for-beautiful-plotting-in-r/)
 -   [Personality Project for R](http://personality-project.org/r/)
 -   [R for Data Science](https://r4ds.had.co.nz/index.html)
 -   [Psychometrics in R](https://bookdown.org/annabrown/psychometricsR/)
