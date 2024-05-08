@@ -33,6 +33,8 @@
 
 ### Stats
 
+**EFAtools**: EFAtools is an R package (R Core Team, 2020) that enables fast and flexible analyses in an EFA framework, from tests for suitability of the data for factor analysis and factor retention criteria to hierarchical factor analysis with Schmid-Leiman transformation (Schmid & Leiman, 1957) and McDonald’s omegas (eg, McDonald, 1999). 
+
 
 ### Machine Learning
 
