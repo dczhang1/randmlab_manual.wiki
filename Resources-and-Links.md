@@ -37,3 +37,8 @@ The marginaleffects package allows R and Python users to compute and plot three 
 
 
 ### Machine Learning
+
+
+### Other
+
+**stargazer**: The stargazer package in R provides functions to easily create publication-ready tables and LaTeX code for printing regression model outputs. Its main function is stargazer(), which takes model objects from regression functions like lm(), glm(), etc. as inputs and returns a formatted table summarizing the models' coefficients, standard errors, p-values, and other statistics. Key features of stargazer() include the ability to compare multiple models side-by-side, customize table styles, titles, and labels, add notes below the table, and directly output LaTeX code for inclusion in manuscripts. Beyond regression tables, stargazer also contains functions to generate summary statistics tables, cross-tabulation tables, and other common tables needed when reporting results. Overall, stargazer streamlines and simplifies the process of summarizing statistical model outputs in R for research papers and publications
