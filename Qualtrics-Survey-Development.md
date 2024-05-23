@@ -16,7 +16,7 @@ The first block "Default Question Block" should be used for consent script, info
 **For example**
 ![image](https://github.com/dczhang1/randmlab_manual/assets/33037949/ff21cd15-19a5-4a1b-b330-c7dc1482292e)
 
-For survey research, I advise using a new block for every single psychological measure, and naming the block with an abbreviation of the measure. Within the block, you can use matrix tables to create multi-item scales. 
+For survey research, I advise using a new block for every single psychological measure, and naming the block with an abbreviation of the measure. Within the block, you can use matrix tables to create multi-item scales. The reason is that it allows you to easily see what measures are included in your survey, and remove/relocate them easily and efficiently.
 
 **For example**
 ![image](https://github.com/dczhang1/randmlab_manual/assets/33037949/400b4acc-3554-4488-8843-4e13ac2b2dff)
