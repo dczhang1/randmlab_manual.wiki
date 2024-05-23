@@ -45,7 +45,7 @@ When using multiple choice questions, it is best to have one on each new page, t
 
 # Coding and Labels
 
-I recommend manually checking the value coding and question export tags for all your survey items. Sometimes, the process of adding/removing items may shuffle the labels. This option is also useful when there is an attention check question embedded in a questionnaire. I advise labeling attention check question separately while keeping other questions in original item order. The Recode Values menu can be found by expanding the "Question Behavior" tab after selection the question. 
+I recommend manually checking the value coding and question export tags for all your survey items. Sometimes, the process of adding/removing items may shuffle the labels. This option is also useful when there is an attention check question embedded in a questionnaire. I advise labeling attention check question separately while keeping other questions in original item order. The Recode Values menu can be found by expanding the "Question Behavior" tab after selection the question. Of course, you can do this in the backend in R. But it is easier to prepare the survey up front to be more readable to reduce error later. 
 
 ![image](https://github.com/dczhang1/randmlab_manual/assets/33037949/28913852-e858-48d9-90dc-350153e57260)
 
