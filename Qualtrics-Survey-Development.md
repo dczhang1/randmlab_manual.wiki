@@ -87,3 +87,52 @@ Please use this template to create a [codebook](https://lsumail2.sharepoint.com/
 # Checklist
 
 Below is a non-exhaustive checklist for your survey. 
+
+## Survey Naming
+- [ ] Use descriptive survey names.
+- [ ] Include the title of the study, the date of survey administration, and additional delineators.
+- [ ] Use the Qualtrics folder system to organize your surveys.
+
+## Survey Blocks
+- [ ] Use the "Default Question Block" for consent script, informed consent, or any personal ID.
+- [ ] Create a new block for each psychological construct/scale.
+- [ ] Name each block with an abbreviation of the measure (e.g., NEO-PI)
+- [ ] Use matrix tables for multi-item scales within blocks.
+
+## Question Types
+- [ ] Use matrix table for multi-item psychometric measures using Likert scales.
+- [ ] Use text entry for open-ended text responses (e.g., age, occupation, job title).
+- [ ] Use multiple choice for single Likert-style items with discrete choices.
+- [ ] Format multiple choice questions as "Drop-down" for many discrete (7 or more) choices.
+- [ ] Place each multiple choice question on a new page for readability.
+
+## Coding and Labels
+- [ ] Manually check value coding and question export tags for all survey items.
+- [ ] Label attention check questions separately.
+- [ ] Use the "Recode Values" menu for adjusting value (e.g., reverse scoring).
+- [ ] Use all caps when labeling items, scales, or blocks.
+- [ ] Avoid spaces in labeling; use underscores instead.
+- [ ] Keep variable labels at a reasonable length (8 to 10 characters max).
+
+## Attention Check
+- [ ] Include attention check questions throughout the survey.
+- [ ] Use one attention check question for surveys less than 5 minutes.
+- [ ] Use two attention check questions for surveys between five and ten minutes.
+- [ ] Follow Prolific's attention and comprehension check policy if applicable.
+- [ ] Use Qualtrics' internal scoring option for attention check questions.
+
+## Other Options
+- [ ] Use "Request Response" for all survey items.
+- [ ] Use "Force Response" only under special circumstances.
+- [ ] Follow the Prolific integration guide if administering the survey on Prolific.
+- [ ] Add validation for open-ended responses (e.g., number only for age).
+
+## Codebook
+- [ ] Use the provided codebook template.
+- [ ] Create the codebook after data collection to capture any last-minute changes to the survey.
+
+## Quality Check
+- [ ] Ask multiple people to test the survey for length
+- [ ] Generate fake data to review data structure and completeness
+- [ ] Review output variable labels
+- [ ] Make sure unique identifers (e.g., Prolific ID, Student ID) are included in all multi-wave surveys.
