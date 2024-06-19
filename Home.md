@@ -5,7 +5,7 @@ This page contains various procedures, tools, and resources to successfully cond
 |Project|Status|Investigators|
 |---|---|---|
 |Risk Meta|Under Review @ JAP|Don, Katelyn, Hannah, Tyler|
-|Risk Propensity and Salary|Under Review @ PWQ|Vanessa, Don, John-Luke|
+|Risk Propensity and Salary|Under Review @ APIR|Vanessa, Don, John-Luke|
 |Risk Review|Writing|Don, Katelyn|
 |Risk Styles|Writing|Don, Rachel|
 |Narcissism and Risk Taking|Writing|Tyler, Don|
